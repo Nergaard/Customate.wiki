@@ -14,4 +14,5 @@ På sikt vil man kunne utvide til skjermer inne i butikken hvor man kan få hjel
 
 To skjermer: Kan være en stor skjerm (enten ca 19-tommer touch eller en større lcd uten touch) i tillegg til en raspi touch screen på ca 7 tommer. Den store skjermen skal være selve prosessen mens den lille skjermen er navigasjon. 
 
-## Bygge videre: Pop-up-kiosk for skreddersydd bruk.
+### Bygge videre: 
+Pop-up-kiosk for skreddersydd bruk.
