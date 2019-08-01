@@ -16,3 +16,4 @@ To skjermer: Kan være en stor skjerm (enten ca 19-tommer touch eller en større
 
 ### Bygge videre: 
 Pop-up-kiosk for skreddersydd bruk.
+Begynner å danne meg et bilde av et system hvor brukeren "plug-and-player" kiosken sin, men kan velge ulike presentasjoner og "bygge" sin egen funksjonalitet. Jeg tror at å starte med nisjen "kundetilbakemeldinger" kan skaleres til alle mulige slags bruksområder. F.eks hvis man står på stand kan det være genialt å ha med seg en "rekvisitt" hvor folk kan lese eller legge inn info. 
