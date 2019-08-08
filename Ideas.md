@@ -20,4 +20,4 @@ Begynner å danne meg et bilde av et system hvor brukeren "plug-and-player" kios
 
 Føler egentlig at dette produktet sin "egenhet" vil ligge i brukerens mulighet til å enkelt "bygge" sin egen kioskløsning. For å få på plass en plattform å utvikle på er det nok fornuftig å bygge en av løsningene (altså hva mangler i butikken), før man videreutvikler til et system som kunden kan justere til sine egne behov. 
 
-For å skape dette må det bygges et omfattende web-system i form av browser-gui og apper som kan påvirke funksjonalitet og uttrykk i kiosken. Danner meg noen umiddelbare ideer om drag-and-drop-funksjonalitet. 
+For å skape dette må det bygges et omfattende web-system i form av browser-gui og apper som kan påvirke funksjonalitet og uttrykk i kiosken. Danner meg noen umiddelbare ideer om drag-and-drop-funksjonalitet. **Det er ekstremt viktig at du tar dette steg for steg. Du kan godt skissere noen enkle planer for hvordan dette skal utvikle seg til et slags CMS, men FULLFØR PROTOTYPEN!**
