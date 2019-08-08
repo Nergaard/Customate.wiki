@@ -17,3 +17,7 @@ To skjermer: Kan være en stor skjerm (enten ca 19-tommer touch eller en større
 ### Bygge videre: 
 Pop-up-kiosk for skreddersydd bruk.
 Begynner å danne meg et bilde av et system hvor brukeren "plug-and-player" kiosken sin, men kan velge ulike presentasjoner og "bygge" sin egen funksjonalitet. Jeg tror at å starte med nisjen "kundetilbakemeldinger" kan skaleres til alle mulige slags bruksområder. F.eks hvis man står på stand kan det være genialt å ha med seg en "rekvisitt" hvor folk kan lese eller legge inn info. 
+
+Føler egentlig at dette produktet sin "egenhet" vil ligge i brukerens mulighet til å enkelt "bygge" sin egen kioskløsning. For å få på plass en plattform å utvikle på er det nok fornuftig å bygge en av løsningene (altså hva mangler i butikken), før man videreutvikler til et system som kunden kan justere til sine egne behov. 
+
+For å skape dette må det bygges et omfattende web-system i form av browser-gui og apper som kan påvirke funksjonalitet og uttrykk i kiosken. Danner meg noen umiddelbare ideer om drag-and-drop-funksjonalitet. 
