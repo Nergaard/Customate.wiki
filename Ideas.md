@@ -1,4 +1,6 @@
 # Ideen
+Gjøre det ekstremt enkelt for kunder å få hjelp og kunne gi tilbakemldinger. Customate skal ikke erstatte ansatte, men bruke automatisering til å hjelpe ansatte å levere kundeservice på et veldig høyt nivå.
+
 Stand med touchskjerm og eventuelt tastatur som skal gi forbrukeren mulighet til å direkte påvirke hvilke varer de føler mangler i butikken. 
 
 Går du inn i butikken, men ikke finner det du trenger kan det fort hende du dropper hele handleturen. 
