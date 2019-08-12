@@ -9,6 +9,8 @@ Hva er det som mangler i din nærbutikk? Kanskje er det flere som savner det sam
 
 
 ## Tanker
+Det kan hende at et blir vanskelig å få en dagligvarebutikk med på laget i utgangspunktet, fordi de mest sannsynlig styres ganske strengt ovenfra. En ide er å prøve å finne en mindre forhandler som det er større sjanse for at kan ta beslutninger selv. Kjenner du noen? Hvem kan passe til dette? 
+
 Stilren stand med stort tekst som beskriver funksjonen.
 Stor nok skjerm til å ha stor tekst slik at alle kunder kan lese og forstå. 
 
